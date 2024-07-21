@@ -1,5 +1,3 @@
-# Jerusalem Chess 
-
 
 ### Created by:
 
